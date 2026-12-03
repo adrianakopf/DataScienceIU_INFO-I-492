@@ -1,12 +1,6 @@
     ANALYZING MEDICARE PART D DRUG SPENDING AND UTILIZATION TRENDS AND PREDICTING FUTURE DRUG SPENDING USING MACHINE LEARNING
 
-    Adriana Kopf
-    Indiana University | Data Science
-    INFO-I 492, Senior Thesis
-    Advisor: Dr. Sridhar Ramachandran
-    December 3, 2026
-
-    1. PROJECT OVERVIEW
+     1. PROJECT OVERVIEW
 
     This project examines Medicare Part D drug spending and utilization trends from 2020 through 2024 and evaluates whether historical spending and utilization information can be used to predict drug-level gross spending in 2024. Six prediction methods are compared to determine whether regression and machine learning approaches improve prediction accuracy beyond a simple previous-year spending baseline.
 
@@ -147,20 +141,8 @@
     - Findings are specific to the program, drugs, and years studied and do not establish causal relationships.
 
     Future research could use rolling-year validation, incorporate additional pricing and policy variables, evaluate separate models for high-cost drugs, examine nonnegative prediction methods, and compare models with different combinations of historical utilization predictors.
-
-    12. SUPPLEMENTARY PROJECT MATERIALS
-
-    Project repository:
-    https://github.com/adrianakopf/DataScienceIU_INFO-I-492
-
-    Jupyter Notebook:
-    https://github.com/adrianakopf/DataScienceIU_INFO-I-492/blob/main/MedicarePartD.ipynb
-
-    Shared research folder: FA26-INFO-I492
-
-    The notebook contains the implemented workflow, parameter settings, and analytical outputs. The final thesis provides the detailed methodology, interpretation, limitations, and references.
-
-    13. REPRODUCIBILITY NOTES
+ 
+    12. REPRODUCIBILITY NOTES
 
     - Run notebook cells in sequence because later cells depend on variables created earlier.
     - Keep data.csv accessible to the notebook.
